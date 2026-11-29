@@ -103,3 +103,7 @@ out/
 .settings/
 bin/
 !**/src/**/bin/
+
+# dotenv:
+.env
+.env.*
